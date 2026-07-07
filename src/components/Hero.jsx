@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowRight, Play, CheckCircle2, TrendingUp, DollarSign, Award, Users } from 'lucide-react';
 
@@ -68,15 +69,15 @@ export default function Hero() {
               transition={{ duration: 0.6, delay: 0.3 }}
               className="flex flex-wrap items-center gap-4 mb-12"
             >
-              <a
-                href="#pricing"
+              <Link
+                to="/grants"
                 className="flex items-center gap-2 text-base font-semibold bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white px-7 py-3.5 rounded-xl shadow-lg shadow-indigo-600/25 hover:shadow-indigo-600/40 hover:-translate-y-0.5 transition-all duration-200"
               >
-                Start Free Trial
+                Browse Grants
                 <ArrowRight className="w-5 h-5" />
-              </a>
+              </Link>
               <a
-                href="#faqs"
+                href="#pricing"
                 className="flex items-center gap-2 text-base font-semibold bg-slate-900 hover:bg-slate-800 text-slate-200 hover:text-white px-7 py-3.5 rounded-xl border border-slate-800 hover:border-slate-700 transition-all duration-200"
               >
                 <Play className="w-4 h-4 fill-current text-indigo-400" />
